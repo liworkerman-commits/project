@@ -1,0 +1,23 @@
+[project]
+name = "personal-ai-assistant"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "requests==2.32.3",
+    "python-dotenv>=1.0.1",
+]
+readme = "README.md"
+description = "Personalized AI assistant (CLI) with sandboxed file tools and provider fallback"
+
+[project.scripts]
+pai-assistant = "personal_ai_assistant.main:run"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 100
+
+[tool.black]
+line-length = 100

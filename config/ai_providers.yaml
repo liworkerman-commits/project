@@ -1,0 +1,17 @@
+providers:
+  - name: openrouter
+    priority: 1
+    models: ["openrouter/auto"]
+    rate_limit: 100/min
+    timeout: 30s
+    retry_codes: [429,500,502,503,504]
+  - name: gemini
+    priority: 2
+    models: ["gemini-1.5-pro"]
+    timeout: 30s
+    retry_codes: [429,500,502,503,504]
+  - name: chatgpt
+    priority: 3
+    models: ["gpt-4o-mini"]
+    timeout: 30s
+    retry_codes: [429,500,502,503,504]
